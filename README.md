@@ -217,3 +217,7 @@ docker compose start
 ## 相关链接
 
 - 管理后台：`http://<主机IP>:8080/admin/`
+
+## app下载
+<img width="840" height="840" alt="image" src="https://github.com/user-attachments/assets/9f01fa93-6783-489c-9eb6-c0959c0958a6" />
+
